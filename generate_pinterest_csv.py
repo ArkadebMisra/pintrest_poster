@@ -15,7 +15,7 @@ DEFAULT_DESCRIPTION = "Download high-res 9:16 mobile wallpapers! #wallpaper #pho
 DESTINATION_LINK = ""  # Optional: e.g., your Ko-fi URL
 KEYWORDS = "mobile wallpaper, phone background, aesthetic wallpaper"
 
-INTERVAL_MINUTES = 5
+INTERVAL_MINUTES = 30
 # =================================================
 
 SUPPORTED_EXTENSIONS = {".png", ".jpg", ".jpeg", ".webp"}
