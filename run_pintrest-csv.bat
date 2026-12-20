@@ -1,0 +1,2 @@
+python "D:\ComfyUI_windows_portable\ComfyUI\output\z-image_foodzz\prompt_creator\generated_wallpapers\pintrest_poster\generate_pinterest_csv.py"
+pause
